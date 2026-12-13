@@ -1,0 +1,6 @@
+/* HowItWorks.css */
+.how-section { text-align:center; }
+.steps-timeline { display:flex; flex-direction:column; gap:30px; max-width:800px; margin-top:40px; }
+.step-card { background:var(--bg-card); backdrop-filter:blur(16px); border:1px solid var(--glass-border); border-radius:var(--radius-lg); padding:30px; display:flex; align-items:center; gap:24px; text-align:left; transition:0.3s; }
+.step-card:hover { transform:translateX(8px); box-shadow:0 12px 30px rgba(124,131,253,0.18); }
+.step-number { font-size:2.5rem; font-weight:900; background:linear-gradient(135deg, var(--primary), var(--accent)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; width:60px; text-align:center; }

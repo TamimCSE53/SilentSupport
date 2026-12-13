@@ -1,0 +1,339 @@
+.session-page {
+  max-width: 1180px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+.doctors-directory {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 18px;
+}
+
+.doctor-card {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.doctor-card.selected {
+  border-color: rgba(45, 212, 191, 0.65);
+  box-shadow: 0 12px 32px rgba(45, 212, 191, 0.12);
+}
+
+.doctor-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.doctor-card-top h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.doctor-handle {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.doctor-spec {
+  margin: 0;
+  color: var(--primary-light);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.doctor-bio {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.doctor-card-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.doctor-fee {
+  font-weight: 700;
+  color: var(--secondary-light);
+}
+
+.booking-gate {
+  width: 100%;
+  max-width: 560px;
+}
+
+.booking-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.booking-form-card,
+.qr-payment-card,
+.my-bookings-card {
+  width: 100%;
+  text-align: left;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.booking-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.booking-label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.mode-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mode-pill {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.84rem;
+}
+
+.mode-pill.active {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.payment-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+}
+
+.pm-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.pm-btn.active {
+  background: rgba(45, 212, 191, 0.16);
+  border-color: var(--secondary);
+  color: var(--secondary-light);
+}
+
+.qr-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.qr-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+}
+
+.booking-code-pill {
+  font-family: monospace;
+  font-weight: 700;
+  color: var(--primary-light);
+}
+
+.qr-image {
+  width: 220px;
+  height: 220px;
+  border-radius: 16px;
+  background: #fff;
+  padding: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.qr-hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.qr-status-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.86rem;
+}
+
+.qr-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 36px 14px;
+  color: var(--text-muted);
+}
+
+.my-bookings-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.booking-item-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--glass-border);
+}
+
+.booking-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.proposed-banner {
+  margin-top: 6px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--badge-bg);
+  border: 1px solid var(--badge-border);
+  color: var(--badge-text);
+  font-size: 0.84rem;
+}
+
+.reschedule-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr auto;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--glass-border);
+}
+
+.btn-danger-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--alert-error-bg);
+  border: 1px solid rgba(251, 113, 133, 0.4);
+  color: var(--alert-error-text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .reschedule-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+.booking-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.booking-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pay-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  background: rgba(148, 163, 184, 0.16);
+  color: var(--text-secondary);
+}
+
+.pay-badge--qr_scanned_paid,
+.pay-badge--verified,
+.pay-badge--confirmed,
+.pay-badge--completed {
+  background: rgba(45, 212, 191, 0.16);
+  color: var(--secondary-light);
+}
+
+.pay-badge--pending,
+.pay-badge--submitted {
+  background: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+}
+
+.pay-badge--rejected,
+.pay-badge--cancelled {
+  background: rgba(251, 113, 133, 0.18);
+  color: #fda4af;
+}
+
+@media (max-width: 900px) {
+  .booking-grid {
+    grid-template-columns: 1fr;
+  }
+  .booking-row {
+    grid-template-columns: 1fr;
+  }
+}

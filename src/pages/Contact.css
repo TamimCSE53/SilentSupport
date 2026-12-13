@@ -1,5 +1,0 @@
-/* Contact.css */
-.contact-section { gap: 30px; }
-.contact-card { width: 100%; max-width: 600px; }
-.contact-card input, .contact-card textarea { width: 100%; background: rgba(255,255,255,0.05); border: 1px solid var(--glass-border); border-radius: 12px; padding: 14px; color: #fff; margin-bottom: 16px; outline: none; }
-.contact-card input:focus, .contact-card textarea:focus { border-color: var(--primary); box-shadow: 0 0 15px rgba(108,92,231,0.3); }

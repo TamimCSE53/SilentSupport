@@ -1,0 +1,10 @@
+.contact-card {
+  width: 100%;
+  max-width: 580px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}

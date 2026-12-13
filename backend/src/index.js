@@ -45,6 +45,15 @@ const authLimiter = rateLimit({
   legacyHeaders: false,
 });
 
+app.get('/', (_req, res) => {
+  res.json({
+    ok: true,
+    service: 'SilentSupport API Server',
+    health: '/api/health',
+    stats: '/api/stats/live',
+  });
+});
+
 app.get('/api/health', (_req, res) => {
   res.json({
     ok: true,

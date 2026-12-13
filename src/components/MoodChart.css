@@ -1,0 +1,5 @@
+/* MoodChart.css */
+.mood-chart { display:flex; align-items:flex-end; gap:20px; justify-content:center; padding:20px 0; }
+.chart-bar-container { display:flex; flex-direction:column; align-items:center; gap:8px; }
+.chart-bar { width:36px; background:linear-gradient(to top, var(--primary), var(--accent)); border-radius:6px 6px 0 0; transition:height 0.8s ease; min-height:4px; }
+.chart-label, .chart-value { font-size:0.8rem; color:var(--text-secondary); }

@@ -1,0 +1,5 @@
+/* AdminDashboard.css */
+.admin-section { gap: 30px; align-items: stretch; max-width: 1000px; }
+.admin-card { width: 100%; }
+.admin-table { width: 100%; border-collapse: collapse; color: var(--text-secondary); }
+.admin-table th, .admin-table td { padding: 12px; border-bottom: 1px solid var(--glass-border); text-align: left; }

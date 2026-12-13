@@ -1,0 +1,9 @@
+/* ForumPost.css */
+.forum-post-page { max-width: 800px; margin: 0 auto; gap: 30px; }
+.post-main { text-align: left; }
+.post-category-badge { background: rgba(108,92,231,0.2); padding: 4px 14px; border-radius: 20px; font-size: 0.8rem; color: var(--primary-light); }
+.post-content { margin: 20px 0; color: var(--text-secondary); line-height: 1.8; }
+.post-actions { display: flex; justify-content: space-between; align-items: center; }
+.replies-section { width: 100%; }
+.reply-card { text-align: left; margin-bottom: 16px; }
+.author { color: var(--accent-light); font-style: italic; }

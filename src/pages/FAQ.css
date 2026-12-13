@@ -1,0 +1,8 @@
+/* FAQ.css */
+.faq-section { gap: 30px; }
+.faq-list { width: 100%; max-width: 800px; }
+.faq-item { cursor: pointer; margin-bottom: 16px; }
+.faq-question { display: flex; justify-content: space-between; align-items: center; font-weight: 600; }
+.faq-icon { font-size: 1.5rem; color: var(--primary-light); }
+.faq-answer { margin-top: 16px; color: var(--text-secondary); animation: fadeIn 0.3s; }
+@keyframes fadeIn { from { opacity:0; transform:translateY(-10px); } to { opacity:1; transform:translateY(0); } }

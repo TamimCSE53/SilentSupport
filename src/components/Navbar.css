@@ -1,0 +1,29 @@
+/* Navbar.css */
+.navbar {
+  position: fixed; top:16px; left:50%; transform:translateX(-50%);
+  width: calc(100% - 48px); max-width:1350px; z-index:1000;
+  background: rgba(15,15,40,0.7); backdrop-filter:blur(20px);
+  border:1px solid var(--glass-border); border-radius:32px;
+  padding:14px 28px; display:flex; align-items:center; justify-content:space-between;
+  transition: all 0.4s;
+}
+.navbar.scrolled { top:6px; background:rgba(10,10,30,0.9); box-shadow:0 8px 40px rgba(108,92,231,0.3); }
+.nav-logo { display:flex; align-items:center; gap:10px; font-size:1.5rem; font-weight:700; color:var(--text-primary); text-decoration:none; }
+.logo-icon { width:40px; height:40px; background:linear-gradient(135deg, var(--primary), var(--accent)); border-radius:12px; display:flex; align-items:center; justify-content:center; animation:logoPulse 3s infinite; }
+@keyframes logoPulse { 0%,100%{box-shadow:0 0 25px rgba(108,92,231,0.5);} 50%{box-shadow:0 0 50px rgba(253,121,168,0.7);} }
+.nav-links { display:flex; list-style:none; gap:6px; align-items:center; }
+.nav-links a { color:var(--text-secondary); text-decoration:none; padding:8px 16px; border-radius:25px; font-size:0.9rem; font-weight:500; transition:0.3s; }
+.nav-links a:hover, .nav-links a.active { color:#fff; background:rgba(108,92,231,0.2); box-shadow:0 0 20px rgba(108,92,231,0.2); }
+.nav-cta { background:linear-gradient(135deg, var(--primary), var(--accent)) !important; color:#fff !important; font-weight:600 !important; animation:ctaGlow 2s infinite; }
+@keyframes ctaGlow { 0%,100%{box-shadow:0 4px 20px rgba(108,92,231,0.5);} 50%{box-shadow:0 4px 40px rgba(253,121,168,0.7);} }
+.hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; z-index:1001; }
+.hamburger span { width:28px; height:3px; background:var(--text-primary); border-radius:3px; transition:0.3s; }
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,6px);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-6px);}
+@media (max-width:1024px) {
+  .nav-links { position:fixed; top:0; right:-100%; width:300px; height:100vh; background:rgba(10,10,30,0.95); backdrop-filter:blur(30px); flex-direction:column; padding:100px 25px 30px; transition:right 0.5s; border-left:1px solid var(--glass-border); align-items:stretch; }
+  .nav-links.open { right:0; }
+  .hamburger { display:flex; }
+}
+.nav-overlay { position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:999; }

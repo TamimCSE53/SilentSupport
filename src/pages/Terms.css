@@ -1,0 +1,6 @@
+.blog-section { text-align: center; }
+.blog-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 1000px; margin-top: 40px; }
+.blog-card { text-align: left; padding: 24px; }
+.blog-card h3 { margin-bottom: 12px; }
+.blog-card p { color: var(--text-secondary); margin-bottom: 16px; }
+@media (max-width: 768px) { .blog-grid { grid-template-columns: 1fr; } }

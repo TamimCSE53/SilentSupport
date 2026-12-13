@@ -1,0 +1,7 @@
+/* Testimonials.css */
+.testimonials-section { text-align: center; }
+.testimonials-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1100px; margin-top: 40px; }
+.testimonial-card { text-align: center; }
+.quote { font-style: italic; font-size: 1.1rem; color: var(--text-primary); margin-bottom: 16px; }
+.author { color: var(--primary-light); font-weight: 600; }
+@media (max-width: 768px) { .testimonials-grid { grid-template-columns: 1fr; } }

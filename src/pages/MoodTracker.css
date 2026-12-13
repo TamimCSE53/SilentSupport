@@ -1,0 +1,6 @@
+/* MoodTracker.css */
+.mood-section { gap:30px; }
+.mood-card { width:100%; max-width:600px; }
+.mood-selector { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+.mood-btn { background:rgba(255,255,255,0.05); border:1px solid var(--glass-border); border-radius:30px; padding:12px 24px; color:var(--text-primary); cursor:pointer; transition:0.3s; }
+.mood-btn:hover { background:var(--primary); border-color:var(--primary); transform:scale(1.05); box-shadow:0 0 20px rgba(108,92,231,0.4); }

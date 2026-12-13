@@ -1,0 +1,6 @@
+/* CrisisSupport.css */
+.crisis-section { text-align: center; gap: 30px; }
+.crisis-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1100px; margin-top: 20px; }
+.crisis-card { text-align: center; }
+.crisis-number { font-size: 1.5rem; font-weight: bold; background: linear-gradient(135deg, var(--accent), var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 12px 0; }
+@media (max-width: 768px) { .crisis-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,6 @@
+/* ResourceCenter.css */
+.resources-section { text-align: center; }
+.resources-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; max-width: 1100px; margin-top: 40px; }
+.resource-card { text-align: left; }
+.resource-card p { color: var(--text-secondary); margin: 12px 0; }
+@media (max-width: 768px) { .resources-grid { grid-template-columns: 1fr; } }

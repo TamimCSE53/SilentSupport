@@ -1,0 +1,4 @@
+.page-section { text-align: center; }
+.privacy-content { max-width: 800px; margin: 0 auto; text-align: left; }
+.privacy-content h3 { color: var(--primary-light); margin-top: 24px; }
+.privacy-content p { color: var(--text-secondary); margin: 12px 0; line-height: 1.8; }
